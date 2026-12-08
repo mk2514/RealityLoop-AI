@@ -21,3 +21,6 @@ backend/htmlcov/
 !.env.example
 examples/esp32-conveyor/src/secrets.h
 MetroPT3.csv
+*.sqlite3
+*.sqlite3-*
+*.log
